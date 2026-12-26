@@ -1,0 +1,6 @@
+{
+  "name": "DeskPilot",
+  "description": "Voice and text AI desktop automation agent that opens apps, reads READMEs, draws live in Paint or via code, and installs on your desktop.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
